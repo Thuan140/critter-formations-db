@@ -48,5 +48,55 @@
         null
       ]
     ]
+  },
+  {
+    "id": "custom_23_60_dc4ee1fb",
+    "stage_start": 60,
+    "stage_end": 60,
+    "tatari_level": 444,
+    "selected_for_website": true,
+    "verified": true,
+    "source": "owner_auto",
+    "strategy": "Ưu tiên Form #2 (23-60 – 23-62)",
+    "win_duration_sec": 26,
+    "win_count": 1,
+    "updated_at": "2026-12-29T20:00:16Z",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "lickflicker",
+        "gibber",
+        "serrabloom",
+        "zappur",
+        "boldclaw"
+      ],
+      [
+        "kitjitsu",
+        "charflutter",
+        "rockwu",
+        "cheerspring",
+        "sparkdoe"
+      ],
+      [
+        "azurion",
+        "frostique",
+        "waveflutter",
+        "tideon",
+        "voltmare"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
   }
 ]
