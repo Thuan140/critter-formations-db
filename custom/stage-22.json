@@ -1,0 +1,22 @@
+[
+  {
+    "id": "custom_22_40_dampere_boss_slayer",
+    "stage_start": 40,
+    "stage_end": 40,
+    "tatari_level": 398,
+    "selected_for_website": true,
+    "verified": true,
+    "source": "owner_auto",
+    "strategy": "Tự tối ưu #1 (Nâng Khắc Boss gibber+wattail+gopher+funglet+đảoZappur)",
+    "win_duration_sec": 34,
+    "win_count": 1,
+    "updated_at": "2026-12-28T05:29:03+07:00",
+    "board": [
+      [null, null, null, null, null],
+      ["hellhound", "rockshell", "dampere", null, "orchitoria"],
+      [null, "cheerspring", "blitzmane", "frostique", null],
+      ["phantifox", "rockong", "cratzar", "hyphoria", "frugagon"],
+      [null, "haplysia", "morphanessa", "azurion", null]
+    ]
+  }
+]
