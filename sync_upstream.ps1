@@ -18,7 +18,7 @@ for ($i = 0; $i -lt $files.Count; $i += 80) {
     $end = [Math]::Min($i + 79, $files.Count - 1)
     $slice = $files[$i..$end]
     $tmpTar = Join-Path $env:TEMP "chunk_$i.tar"
-    & git -C $tmp archive --format=tar -o $tmpTar HEAD -- @slice
+    & git -c core.protectNTFS=false -C $tmp archive --format=tar -o $tmpTar HEAD -- @slice
     & tar -xf $tmpTar -C $PSScriptRoot
     Remove-Item -Force $tmpTar
 }
