@@ -1,0 +1,52 @@
+[
+  {
+    "id": "custom_24_6_1a0082f5",
+    "stage_start": 6,
+    "stage_end": 6,
+    "tatari_level": null,
+    "selected_for_website": true,
+    "verified": true,
+    "source": "owner_auto",
+    "strategy": "Tự tối ưu #2 (Full 5★ + Dampere 5 Làn)",
+    "win_duration_sec": 43,
+    "win_count": 1,
+    "updated_at": "2026-12-30T19:15:10Z",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "rockshell",
+        "lickflicker",
+        "beavervolt",
+        "rockwu",
+        "serrabloom"
+      ],
+      [
+        null,
+        "firecoil",
+        "hyphoria",
+        "cheerspring",
+        null
+      ],
+      [
+        "flarevix",
+        "tideon",
+        "waveflutter",
+        "azurion",
+        "bastogard"
+      ],
+      [
+        "frugagon",
+        null,
+        null,
+        null,
+        "galewether"
+      ]
+    ]
+  }
+]
