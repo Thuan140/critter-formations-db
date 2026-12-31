@@ -98,5 +98,55 @@
         "galewether"
       ]
     ]
+  },
+  {
+    "id": "custom_24_8_821b150a",
+    "stage_start": 8,
+    "stage_end": 8,
+    "tatari_level": null,
+    "selected_for_website": true,
+    "verified": true,
+    "source": "owner_auto",
+    "strategy": "Tự tối ưu #1 (5 Làn Cân Bằng + Dampere)",
+    "win_duration_sec": 43,
+    "win_count": 1,
+    "updated_at": "2026-12-31T05:16:49Z",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "rockwu",
+        "lickflicker",
+        "stoodbeak",
+        "serrabloom",
+        "beavervolt"
+      ],
+      [
+        null,
+        "charflutter",
+        "hyphoria",
+        "cheerspring",
+        null
+      ],
+      [
+        "flarevix",
+        "tideon",
+        "waveflutter",
+        "azurion",
+        "bastogard"
+      ],
+      [
+        "frugagon",
+        null,
+        null,
+        null,
+        "zapantler"
+      ]
+    ]
   }
 ]
