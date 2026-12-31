@@ -148,5 +148,55 @@
         "zapantler"
       ]
     ]
+  },
+  {
+    "id": "custom_24_9_d5c427d9",
+    "stage_start": 9,
+    "stage_end": 9,
+    "tatari_level": null,
+    "selected_for_website": true,
+    "verified": true,
+    "source": "owner_auto",
+    "strategy": "Tự tối ưu #1 (Full 5★ + Dampere 5 Làn)",
+    "win_duration_sec": 84,
+    "win_count": 1,
+    "updated_at": "2026-12-31T05:21:40Z",
+    "board": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "rockzilla",
+        "lickflicker",
+        "beavervolt",
+        "rockwu",
+        "serrabloom"
+      ],
+      [
+        null,
+        "charflutter",
+        "hyphoria",
+        "cheerspring",
+        null
+      ],
+      [
+        "flarevix",
+        "tideon",
+        "waveflutter",
+        "azurion",
+        "bastogard"
+      ],
+      [
+        "frugagon",
+        null,
+        null,
+        null,
+        "zapantler"
+      ]
+    ]
   }
 ]
